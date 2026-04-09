@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #2563eb;
+  --color-secondary: #1e293b;
+  --font-family: Inter, sans-serif;
+  --font-base: 16px;
+  --spacing-md: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+}
+
+.token-field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.token-field span {
+  font-size: 0.75rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+.token-field input[type='text'] {
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #cbd5e1;
+  background-color: #fff;
+  padding: 0.5rem 0.75rem;
+  color: #0f172a;
+  outline: none;
+  transition: all 200ms ease;
+}
+
+.token-field input[type='text']:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-primary) 18%, transparent);
+}
+
+.token-field input[type='color'] {
+  width: 100%;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #cbd5e1;
+  background-color: #fff;
+  padding: 0.25rem;
+}
+
+.token-field input[type='range'] {
+  accent-color: var(--color-primary);
+}
+
+.preview-h1,
+.preview-h2,
+.preview-body,
+.preview-caption,
+.preview-button-primary,
+.preview-button-secondary,
+.preview-button-ghost,
+.preview-input,
+.preview-label,
+.preview-card,
+.mini-btn-primary,
+.mini-h2,
+.mini-caption,
+.mini-card {
+  font-family: var(--font-family);
+  transition: all 200ms ease;
+}
+
+.preview-stack {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.preview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.preview-grid {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.preview-h1 {
+  margin: 0;
+  font-size: calc(var(--font-base) * 2.1);
+  line-height: 1.2;
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+
+.preview-h2 {
+  margin: 0;
+  font-size: calc(var(--font-base) * 1.35);
+  color: var(--color-secondary);
+  font-weight: 600;
+}
+
+.preview-body {
+  margin: 0;
+  font-size: var(--font-base);
+  line-height: 1.65;
+  color: color-mix(in srgb, var(--color-secondary) 82%, white);
+}
+
+.preview-caption {
+  margin: 0;
+  font-size: calc(var(--font-base) * 0.8);
+  color: color-mix(in srgb, var(--color-secondary) 62%, white);
+}
+
+.preview-button-primary,
+.preview-button-secondary,
+.preview-button-ghost {
+  border-radius: 12px;
+  padding: var(--spacing-md);
+  font-size: var(--font-base);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.preview-button-primary {
+  border: none;
+  background: var(--color-primary);
+  color: white;
+}
+
+.preview-button-secondary {
+  border: 2px solid var(--color-secondary);
+  background: transparent;
+  color: var(--color-secondary);
+}
+
+.preview-button-ghost {
+  border: none;
+  background: transparent;
+  color: var(--color-primary);
+}
+
+.preview-button-primary:hover,
+.preview-button-secondary:hover,
+.preview-button-ghost:hover,
+.mini-btn-primary:hover {
+  transform: translateY(-1px) scale(1.02);
+}
+
+.preview-label {
+  display: block;
+  font-size: var(--font-base);
+  color: var(--color-secondary);
+}
+
+.preview-input {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--color-secondary);
+  padding: var(--spacing-md);
+  font-size: var(--font-base);
+  color: var(--color-secondary);
+  margin-top: var(--spacing-md);
+  outline: none;
+}
+
+.preview-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-primary) 25%, transparent);
+}
+
+.preview-card {
+  border-radius: 12px;
+  border: 1px solid var(--color-secondary);
+  padding: var(--spacing-md);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: white;
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.mini-card {
+  border-radius: 12px;
+  border: 1px solid var(--color-secondary);
+  padding: var(--spacing-md);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.mini-btn-primary {
+  border: 1px solid transparent;
+  border-radius: calc(var(--spacing-md) * 0.7);
+  background: var(--color-primary);
+  color: #fff;
+  font-size: calc(var(--font-base) * 0.8);
+  padding: calc(var(--spacing-md) * 0.6) calc(var(--spacing-md) * 1.1);
+}
+
+.mini-h2 {
+  margin: 0;
+  color: var(--color-secondary);
+  font-size: calc(var(--font-base) * 1.05);
+  font-weight: 600;
+}
+
+.mini-caption {
+  margin: 0.2rem 0 0;
+  color: #64748b;
+  font-size: calc(var(--font-base) * 0.72);
+}
